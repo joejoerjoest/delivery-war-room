@@ -637,3 +637,4 @@ RAID Log:
               response = model.generate_content(prompt)
 
          st.markdown("## Meeting Intelligence Output")
+         st.markdown(response.text)
